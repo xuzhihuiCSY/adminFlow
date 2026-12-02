@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-11-01T16:34:57Z",
+  "lastChecked": "2026-12-02T07:29:16Z",
   "auditMode": "all",
   "auditedPrograms": [
     "uw-msds",
@@ -166,26 +166,37 @@
     "programsAuditedThisRun": 158,
     "uniqueLinksChecked": 458,
     "programLinkChecks": 632,
-    "okLinks": 425,
+    "okLinks": 418,
     "verifiedProtectedLinks": 5,
-    "protectedOrRateLimitedLinks": 15,
-    "brokenLinks": 13,
-    "programsWithDeadlineEvidence": 103,
-    "programsMissingDeadlineEvidence": 55,
-    "programsNeedingDeadlineReview": 17
+    "protectedOrRateLimitedLinks": 23,
+    "brokenLinks": 12,
+    "programsWithDeadlineEvidence": 106,
+    "programsMissingDeadlineEvidence": 52,
+    "programsNeedingDeadlineReview": 16
   },
   "linkAudit": {
     "brokenLinks": [
       {
-        "url": "https://admission.rice.edu/apply",
+        "url": "https://admission.stanford.edu/apply/",
         "sources": [
-          "rice-ba-cs:admission",
-          "rice-ba-cs:apply"
+          "stanford-bs-cs:admission",
+          "stanford-bs-cs:apply"
         ],
-        "status": 406,
+        "status": null,
         "statusCategory": "broken",
-        "finalUrl": "https://admission.rice.edu/apply",
-        "error": null,
+        "finalUrl": "https://admission.stanford.edu/apply/",
+        "error": "HTTPSConnectionPool(host='admission.stanford.edu', port=443): Max retries exceeded with url: /apply/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='admission.stanford.edu', port=443) at 0x7ff10984f6d0>, 'Connection to admission.stanford.edu timed out. (connect timeout=12)'))",
+        "verification": null
+      },
+      {
+        "url": "https://admission.stanford.edu/apply/international/index.html",
+        "sources": [
+          "stanford-bs-cs:international"
+        ],
+        "status": null,
+        "statusCategory": "broken",
+        "finalUrl": "https://admission.stanford.edu/apply/international/index.html",
+        "error": "HTTPSConnectionPool(host='admission.stanford.edu', port=443): Max retries exceeded with url: /apply/international/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='admission.stanford.edu', port=443) at 0x7ff1095b2650>, 'Connection to admission.stanford.edu timed out. (connect timeout=12)'))",
         "verification": null
       },
       {
@@ -196,40 +207,6 @@
         "status": 404,
         "statusCategory": "broken",
         "finalUrl": "https://admissions.cornell.edu/international-students",
-        "error": null,
-        "verification": null
-      },
-      {
-        "url": "https://cge.fresnostate.edu/international/future/undergrad/index.html",
-        "sources": [
-          "fresno-bs-cs:international"
-        ],
-        "status": 503,
-        "statusCategory": "broken",
-        "finalUrl": "https://cge.fresnostate.edu/international/future/undergrad/index.html",
-        "error": null,
-        "verification": null
-      },
-      {
-        "url": "https://csm.fresnostate.edu/csci/",
-        "sources": [
-          "fresno-bs-cs:program"
-        ],
-        "status": 503,
-        "statusCategory": "broken",
-        "finalUrl": "https://csm.fresnostate.edu/csci/",
-        "error": null,
-        "verification": null
-      },
-      {
-        "url": "https://engineering.vanderbilt.edu/graduate-admissions/",
-        "sources": [
-          "vanderbilt-ms-cs:international",
-          "vanderbilt-phd-cs:international"
-        ],
-        "status": 404,
-        "statusCategory": "broken",
-        "finalUrl": "https://engineering.vanderbilt.edu/graduate-admissions/",
         "error": null,
         "verification": null
       },
@@ -278,17 +255,6 @@
         "verification": null
       },
       {
-        "url": "https://studentaffairs.fresnostate.edu/are/futurestudent/freshmen/index.html",
-        "sources": [
-          "fresno-bs-cs:admission"
-        ],
-        "status": 503,
-        "statusCategory": "broken",
-        "finalUrl": "https://studentaffairs.fresnostate.edu/are/futurestudent/freshmen/index.html",
-        "error": null,
-        "verification": null
-      },
-      {
         "url": "https://www.cs.wisc.edu/graduate/admissions/",
         "sources": [
           "wisc-ms-cs:admission"
@@ -296,6 +262,17 @@
         "status": 404,
         "statusCategory": "broken",
         "finalUrl": "https://www.cs.wisc.edu/graduate/admissions/",
+        "error": null,
+        "verification": null
+      },
+      {
+        "url": "https://www.csus.edu/international-programs-global-engagement/application-admissions-process/undergraduate.html",
+        "sources": [
+          "sacstate-bs-cs:international"
+        ],
+        "status": 404,
+        "statusCategory": "broken",
+        "finalUrl": "https://www.csus.edu/international-programs-global-engagement/application-admissions-process/undergraduate.html",
         "error": null,
         "verification": null
       },
@@ -320,6 +297,17 @@
         "statusCategory": "broken",
         "finalUrl": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/international-applicants.html",
         "error": null,
+        "verification": null
+      },
+      {
+        "url": "https://www.purdue.edu/gradschool/admissions/how-to-apply/index.html",
+        "sources": [
+          "purdue-ms-cs:apply"
+        ],
+        "status": null,
+        "statusCategory": "broken",
+        "finalUrl": "https://www.purdue.edu/gradschool/admissions/how-to-apply/index.html",
+        "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
         "verification": null
       }
     ],
@@ -376,6 +364,28 @@
         "status": 403,
         "statusCategory": "protected",
         "finalUrl": "https://admissions.ucsc.edu/international-students/",
+        "error": null,
+        "verification": null
+      },
+      {
+        "url": "https://cs.sfsu.edu/",
+        "sources": [
+          "sfsu-bs-cs:program"
+        ],
+        "status": 403,
+        "statusCategory": "protected",
+        "finalUrl": "https://www.sfsu.edu/departments/computer-science",
+        "error": null,
+        "verification": null
+      },
+      {
+        "url": "https://cs.sfsu.edu/grads/graduate-program",
+        "sources": [
+          "sfsu-mscs:program"
+        ],
+        "status": 403,
+        "statusCategory": "protected",
+        "finalUrl": "https://www.sfsu.edu/departments/computer-science",
         "error": null,
         "verification": null
       },
@@ -448,6 +458,40 @@
         "verification": null
       },
       {
+        "url": "https://future.sfsu.edu/admissions/freshmen",
+        "sources": [
+          "sfsu-bs-cs:admission"
+        ],
+        "status": 403,
+        "statusCategory": "protected",
+        "finalUrl": "https://www.sfsu.edu/admission-aid/how-apply/first-year-undergraduate",
+        "error": null,
+        "verification": null
+      },
+      {
+        "url": "https://future.sfsu.edu/international",
+        "sources": [
+          "sfsu-bs-cs:international",
+          "sfsu-mscs:international"
+        ],
+        "status": 403,
+        "statusCategory": "protected",
+        "finalUrl": "https://www.sfsu.edu/",
+        "error": null,
+        "verification": null
+      },
+      {
+        "url": "https://grad.sfsu.edu/",
+        "sources": [
+          "sfsu-mscs:admission"
+        ],
+        "status": 403,
+        "statusCategory": "protected",
+        "finalUrl": "https://www.sfsu.edu/departments/graduate-studies",
+        "error": null,
+        "verification": null
+      },
+      {
         "url": "https://gradschool.cornell.edu/admissions/apply/",
         "sources": [
           "cornell-meng-cs:apply"
@@ -466,6 +510,39 @@
         "status": 403,
         "statusCategory": "protected",
         "finalUrl": "https://gradschool.cornell.edu/admissions/prepare/international-degree-equivalencies/",
+        "error": null,
+        "verification": null
+      },
+      {
+        "url": "https://gsas.harvard.edu/apply",
+        "sources": [
+          "harvard-phd-cs:apply"
+        ],
+        "status": 403,
+        "statusCategory": "protected",
+        "finalUrl": "https://gsas.harvard.edu/apply",
+        "error": null,
+        "verification": null
+      },
+      {
+        "url": "https://gsas.harvard.edu/apply/applying-degree-programs",
+        "sources": [
+          "harvard-phd-cs:admission"
+        ],
+        "status": 403,
+        "statusCategory": "protected",
+        "finalUrl": "https://gsas.harvard.edu/apply/applying-degree-programs",
+        "error": null,
+        "verification": null
+      },
+      {
+        "url": "https://gsas.harvard.edu/apply/applying-degree-programs/english-proficiency",
+        "sources": [
+          "harvard-phd-cs:international"
+        ],
+        "status": 403,
+        "statusCategory": "protected",
+        "finalUrl": "https://gsas.harvard.edu/apply/applying-degree-programs/english-proficiency",
         "error": null,
         "verification": null
       },
@@ -633,11 +710,6 @@
         "program": "BS Computer Science"
       },
       {
-        "id": "calpoly-bs-cs",
-        "school": "Cal Poly San Luis Obispo",
-        "program": "BS Computer Science"
-      },
-      {
         "id": "csulb-bs-cs",
         "school": "Cal State Long Beach",
         "program": "BS Computer Science"
@@ -661,16 +733,6 @@
         "id": "sacstate-bs-cs",
         "school": "Sacramento State",
         "program": "BS Computer Science"
-      },
-      {
-        "id": "sfsu-bs-cs",
-        "school": "San Francisco State University",
-        "program": "BS Computer Science"
-      },
-      {
-        "id": "sfsu-mscs",
-        "school": "San Francisco State University",
-        "program": "MS Computer Science"
       },
       {
         "id": "asu-mscs",
@@ -703,11 +765,6 @@
         "program": "MS Electrical Engineering and Computer Science"
       },
       {
-        "id": "stanford-bs-cs",
-        "school": "Stanford University",
-        "program": "BS Computer Science"
-      },
-      {
         "id": "stanford-ms-cs",
         "school": "Stanford University",
         "program": "MS Computer Science"
@@ -728,9 +785,9 @@
         "program": "BS Computer Science"
       },
       {
-        "id": "usc-bs-cs",
-        "school": "University of Southern California",
-        "program": "BS Computer Science"
+        "id": "wisc-ms-cs",
+        "school": "University of Wisconsin-Madison",
+        "program": "MS Computer Sciences"
       },
       {
         "id": "upenn-mse-cis",
@@ -768,9 +825,9 @@
         "program": "MS Computer Science"
       },
       {
-        "id": "harvard-phd-cs",
-        "school": "Harvard University",
-        "program": "PhD Computer Science"
+        "id": "rice-ba-cs",
+        "school": "Rice University",
+        "program": "BA Computer Science"
       },
       {
         "id": "yale-phd-cs",
@@ -780,6 +837,11 @@
       {
         "id": "caltech-bs-cs",
         "school": "Caltech",
+        "program": "BS Computer Science"
+      },
+      {
+        "id": "jhu-bs-cs",
+        "school": "Johns Hopkins University",
         "program": "BS Computer Science"
       },
       {
@@ -941,6 +1003,11 @@
         "detectedDeadlines": [
           {
             "monthDay": "01-07",
+            "occurrences": 2,
+            "matchedCurrentRecord": false
+          },
+          {
+            "monthDay": "01-20",
             "occurrences": 1,
             "matchedCurrentRecord": false
           },
@@ -981,12 +1048,12 @@
         ],
         "detectedDeadlines": [
           {
-            "monthDay": "08-31",
+            "monthDay": "02-15",
             "occurrences": 1,
             "matchedCurrentRecord": false
           },
           {
-            "monthDay": "11-30",
+            "monthDay": "12-04",
             "occurrences": 1,
             "matchedCurrentRecord": false
           }
@@ -994,17 +1061,17 @@
         "recommendedAction": "review"
       },
       {
-        "id": "jhu-bs-cs",
-        "school": "Johns Hopkins University",
+        "id": "usc-bs-cs",
+        "school": "University of Southern California",
         "program": "BS Computer Science",
         "status": "mismatch",
         "confidence": "medium",
         "currentDeadlines": [
-          "01-02"
+          "01-15"
         ],
         "detectedDeadlines": [
           {
-            "monthDay": "02-15",
+            "monthDay": "01-10",
             "occurrences": 1,
             "matchedCurrentRecord": false
           }
@@ -1023,24 +1090,6 @@
         "detectedDeadlines": [
           {
             "monthDay": "12-10",
-            "occurrences": 1,
-            "matchedCurrentRecord": false
-          }
-        ],
-        "recommendedAction": "review"
-      },
-      {
-        "id": "umass-bs-cs",
-        "school": "University of Massachusetts Amherst",
-        "program": "BS Computer Science",
-        "status": "mismatch",
-        "confidence": "medium",
-        "currentDeadlines": [
-          "01-15"
-        ],
-        "detectedDeadlines": [
-          {
-            "monthDay": "08-01",
             "occurrences": 1,
             "matchedCurrentRecord": false
           }
@@ -1100,7 +1149,7 @@
         ],
         "detectedDeadlines": [
           {
-            "monthDay": "10-08",
+            "monthDay": "11-12",
             "occurrences": 1,
             "matchedCurrentRecord": false
           }
@@ -1119,7 +1168,7 @@
         ],
         "detectedDeadlines": [
           {
-            "monthDay": "10-08",
+            "monthDay": "11-12",
             "occurrences": 1,
             "matchedCurrentRecord": false
           }
@@ -1485,7 +1534,7 @@
           "statusCategory": "ok",
           "snippets": [
             "What you need to know: What you need to know: Key dates & deadlines Quarter of application Quarter begins Application opens Application deadline Notification period Winter* Early January August 1 September 1 November + December Autumn Late September August 15…",
-            "rst-years Summer** Mid-June September 1 November 15 March 1-15 Admission decisions are made only after all first-year applications have been reviewed"
+            "N/A for first-years Summer** Mid-June September 1 November 15 March 1-15 Admission decisions are made only after all first-year applications have been reviewed"
           ]
         }
       ],
@@ -1975,7 +2024,7 @@
           "status": 200,
           "statusCategory": "ok",
           "finalUrl": "https://cdso.utexas.edu/msds",
-          "error": "TLS certificate verification failed; retried without verification.",
+          "error": null,
           "verification": null
         },
         "admission": {
@@ -1985,7 +2034,7 @@
           "status": 200,
           "statusCategory": "ok",
           "finalUrl": "https://cdso.utexas.edu/apply",
-          "error": "TLS certificate verification failed; retried without verification.",
+          "error": null,
           "verification": null
         },
         "international": {
@@ -2005,7 +2054,7 @@
           "status": 200,
           "statusCategory": "ok",
           "finalUrl": "https://cdso.utexas.edu/apply",
-          "error": "TLS certificate verification failed; retried without verification.",
+          "error": null,
           "verification": null
         }
       },
@@ -2328,6 +2377,8 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
+            "neration Admitted Students Admitted Freshman Students Admitted Transfer Students Texas Residents MyStatus Contact Admissions Update: We’ve extended our application deadline to December 7 and our supplemental materials deadline to December 14",
+            "For College of Fine Arts audition applicants, the supplemental materials deadline remains December 10",
             "Online Application Common App ApplyTexas Spring App Key Freshman Admission Dates Summer/Fall Enrollment Application Opens August 1 Early Action Deadline to Apply October 15 Early Action Deadline for Supplemental Materials October 22 Regular Deadline To Apply…",
             "Applicants who receive a notification of deferral and regular deadline applicants will receive a decision by February 15, 2027",
             "Spring Enrollment Deadline To Apply September 1 Deadline for Supplemental Materials September 8 Decisions Released December 1 Application Requirements All application materials must be received by the appropriate deadline to be consider"
@@ -2371,6 +2422,21 @@
             "monthDay": "10-22",
             "occurrences": 1,
             "matchedCurrentRecord": false
+          },
+          {
+            "monthDay": "12-07",
+            "occurrences": 1,
+            "matchedCurrentRecord": false
+          },
+          {
+            "monthDay": "12-10",
+            "occurrences": 1,
+            "matchedCurrentRecord": false
+          },
+          {
+            "monthDay": "12-14",
+            "occurrences": 1,
+            "matchedCurrentRecord": false
           }
         ],
         "matchedDeadlines": [],
@@ -2383,9 +2449,33 @@
           "09-01",
           "09-08",
           "10-15",
-          "10-22"
+          "10-22",
+          "12-07",
+          "12-10",
+          "12-14"
         ],
         "candidateSources": [
+          {
+            "monthDay": "12-07",
+            "rawDate": "December 7",
+            "source": "admission",
+            "url": "https://admissions.utexas.edu/apply/freshman/",
+            "snippet": "neration Admitted Students Admitted Freshman Students Admitted Transfer Students Texas Residents MyStatus Contact Admissions Update: We’ve extended our application deadline to December 7 and our supplemental materials deadline to December 14"
+          },
+          {
+            "monthDay": "12-14",
+            "rawDate": "December 14",
+            "source": "admission",
+            "url": "https://admissions.utexas.edu/apply/freshman/",
+            "snippet": "neration Admitted Students Admitted Freshman Students Admitted Transfer Students Texas Residents MyStatus Contact Admissions Update: We’ve extended our application deadline to December 7 and our supplemental materials deadline to December 14"
+          },
+          {
+            "monthDay": "12-10",
+            "rawDate": "December 10",
+            "source": "admission",
+            "url": "https://admissions.utexas.edu/apply/freshman/",
+            "snippet": "For College of Fine Arts audition applicants, the supplemental materials deadline remains December 10"
+          },
           {
             "monthDay": "08-01",
             "rawDate": "August 1",
@@ -2568,6 +2658,13 @@
       },
       "deadlineEvidence": [
         {
+          "source": "program",
+          "url": "https://www.cs.ucla.edu/undergraduate-program/",
+          "status": null,
+          "statusCategory": "broken",
+          "snippets": []
+        },
+        {
           "source": "admission",
           "url": "https://admission.ucla.edu/apply",
           "status": 200,
@@ -2749,6 +2846,15 @@
       },
       "deadlineEvidence": [
         {
+          "source": "program",
+          "url": "https://gsm.ucdavis.edu/full-time-mba",
+          "status": 200,
+          "statusCategory": "ok",
+          "snippets": [
+            "sions Events December 10, 2026 12:00pm - 1:00pm Your Competitive Application Advantage to a UC Davis MBA or Master of Management Program January 07, 2027 Full-Time MBA Application Deadline: Round 2 January 20, 2027 6:00pm - 7:00pm MBA Information Session Webi…"
+          ]
+        },
+        {
           "source": "admission",
           "url": "https://gsm.ucdavis.edu/full-time-mba/admissions",
           "status": 200,
@@ -2769,6 +2875,11 @@
         "detectedDeadlines": [
           {
             "monthDay": "01-07",
+            "occurrences": 2,
+            "matchedCurrentRecord": false
+          },
+          {
+            "monthDay": "01-20",
             "occurrences": 1,
             "matchedCurrentRecord": false
           },
@@ -2784,9 +2895,24 @@
         ],
         "newCandidateDeadlines": [
           "01-07",
+          "01-20",
           "05-13"
         ],
         "candidateSources": [
+          {
+            "monthDay": "01-07",
+            "rawDate": "January 07, 2027",
+            "source": "program",
+            "url": "https://gsm.ucdavis.edu/full-time-mba",
+            "snippet": "sions Events December 10, 2026 12:00pm - 1:00pm Your Competitive Application Advantage to a UC Davis MBA or Master of Management Program January 07, 2027 Full-Time MBA Application Deadline: Round 2 January 20, 2027 6:00pm - 7:00pm MBA Information Session Webi…"
+          },
+          {
+            "monthDay": "01-20",
+            "rawDate": "January 20, 2027",
+            "source": "program",
+            "url": "https://gsm.ucdavis.edu/full-time-mba",
+            "snippet": "sions Events December 10, 2026 12:00pm - 1:00pm Your Competitive Application Advantage to a UC Davis MBA or Master of Management Program January 07, 2027 Full-Time MBA Application Deadline: Round 2 January 20, 2027 6:00pm - 7:00pm MBA Information Session Webi…"
+          },
           {
             "monthDay": "01-07",
             "rawDate": "January 07, 2027",
@@ -3648,7 +3774,17 @@
           "verification": null
         }
       },
-      "deadlineEvidence": [],
+      "deadlineEvidence": [
+        {
+          "source": "admission",
+          "url": "https://www.calpoly.edu/admissions",
+          "status": 200,
+          "statusCategory": "ok",
+          "snippets": [
+            "The fall 2027 application deadline for our Solano campus (Cal Poly Maritime Academy) has been extended to March 1, 2027"
+          ]
+        }
+      ],
       "deadlineComparison": {
         "status": "no-date-candidates",
         "confidence": "low",
@@ -3996,7 +4132,7 @@
           "status": 202,
           "statusCategory": "ok",
           "finalUrl": "https://catalog.fullerton.edu/preview_program.php?catoid=101&poid=47269",
-          "error": null,
+          "error": "TLS certificate verification failed; retried without verification.",
           "verification": null
         },
         "admission": {
@@ -4067,7 +4203,7 @@
           "status": 202,
           "statusCategory": "ok",
           "finalUrl": "https://catalog.fullerton.edu/preview_program.php?catoid=101&poid=47271",
-          "error": null,
+          "error": "TLS certificate verification failed; retried without verification.",
           "verification": null
         },
         "admission": {
@@ -4235,9 +4371,9 @@
         "international": {
           "url": "https://www.csus.edu/international-programs-global-engagement/application-admissions-process/undergraduate.html",
           "source": "sacstate-bs-cs:international",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
+          "ok": false,
+          "status": 404,
+          "statusCategory": "broken",
           "finalUrl": "https://www.csus.edu/international-programs-global-engagement/application-admissions-process/undergraduate.html",
           "error": null,
           "verification": null
@@ -4269,7 +4405,9 @@
         "newCandidateDeadlines": [],
         "candidateSources": []
       },
-      "issueReasons": []
+      "issueReasons": [
+        "international-link-broken"
+      ]
     },
     {
       "id": "sfsu-bs-cs",
@@ -4286,30 +4424,30 @@
         "program": {
           "url": "https://cs.sfsu.edu/",
           "source": "sfsu-bs-cs:program",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
-          "finalUrl": "https://cs.sfsu.edu/",
+          "ok": false,
+          "status": 403,
+          "statusCategory": "protected",
+          "finalUrl": "https://www.sfsu.edu/departments/computer-science",
           "error": null,
           "verification": null
         },
         "admission": {
           "url": "https://future.sfsu.edu/admissions/freshmen",
           "source": "sfsu-bs-cs:admission",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
-          "finalUrl": "https://future.sfsu.edu/admissions/freshmen",
+          "ok": false,
+          "status": 403,
+          "statusCategory": "protected",
+          "finalUrl": "https://www.sfsu.edu/admission-aid/how-apply/first-year-undergraduate",
           "error": null,
           "verification": null
         },
         "international": {
           "url": "https://future.sfsu.edu/international",
           "source": "sfsu-bs-cs:international",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
-          "finalUrl": "https://future.sfsu.edu/international",
+          "ok": false,
+          "status": 403,
+          "statusCategory": "protected",
+          "finalUrl": "https://www.sfsu.edu/",
           "error": null,
           "verification": null
         },
@@ -4324,7 +4462,22 @@
           "verification": null
         }
       },
-      "deadlineEvidence": [],
+      "deadlineEvidence": [
+        {
+          "source": "program",
+          "url": "https://cs.sfsu.edu/",
+          "status": 403,
+          "statusCategory": "protected",
+          "snippets": []
+        },
+        {
+          "source": "admission",
+          "url": "https://future.sfsu.edu/admissions/freshmen",
+          "status": 403,
+          "statusCategory": "protected",
+          "snippets": []
+        }
+      ],
       "deadlineComparison": {
         "status": "no-date-candidates",
         "confidence": "low",
@@ -4340,7 +4493,11 @@
         "newCandidateDeadlines": [],
         "candidateSources": []
       },
-      "issueReasons": []
+      "issueReasons": [
+        "program-link-protected",
+        "admission-link-protected",
+        "international-link-protected"
+      ]
     },
     {
       "id": "sfsu-mscs",
@@ -4357,30 +4514,30 @@
         "program": {
           "url": "https://cs.sfsu.edu/grads/graduate-program",
           "source": "sfsu-mscs:program",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
-          "finalUrl": "https://cs.sfsu.edu/grads/graduate-program",
+          "ok": false,
+          "status": 403,
+          "statusCategory": "protected",
+          "finalUrl": "https://www.sfsu.edu/departments/computer-science",
           "error": null,
           "verification": null
         },
         "admission": {
           "url": "https://grad.sfsu.edu/",
           "source": "sfsu-mscs:admission",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
-          "finalUrl": "https://grad.sfsu.edu/",
+          "ok": false,
+          "status": 403,
+          "statusCategory": "protected",
+          "finalUrl": "https://www.sfsu.edu/departments/graduate-studies",
           "error": null,
           "verification": null
         },
         "international": {
           "url": "https://future.sfsu.edu/international",
           "source": "sfsu-mscs:international",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
-          "finalUrl": "https://future.sfsu.edu/international",
+          "ok": false,
+          "status": 403,
+          "statusCategory": "protected",
+          "finalUrl": "https://www.sfsu.edu/",
           "error": null,
           "verification": null
         },
@@ -4395,7 +4552,22 @@
           "verification": null
         }
       },
-      "deadlineEvidence": [],
+      "deadlineEvidence": [
+        {
+          "source": "program",
+          "url": "https://cs.sfsu.edu/grads/graduate-program",
+          "status": 403,
+          "statusCategory": "protected",
+          "snippets": []
+        },
+        {
+          "source": "admission",
+          "url": "https://grad.sfsu.edu/",
+          "status": 403,
+          "statusCategory": "protected",
+          "snippets": []
+        }
+      ],
       "deadlineComparison": {
         "status": "no-date-candidates",
         "confidence": "low",
@@ -4411,7 +4583,11 @@
         "newCandidateDeadlines": [],
         "candidateSources": []
       },
-      "issueReasons": []
+      "issueReasons": [
+        "program-link-protected",
+        "admission-link-protected",
+        "international-link-protected"
+      ]
     },
     {
       "id": "csueb-bs-cs",
@@ -4512,9 +4688,9 @@
         "program": {
           "url": "https://csm.fresnostate.edu/csci/",
           "source": "fresno-bs-cs:program",
-          "ok": false,
-          "status": 503,
-          "statusCategory": "broken",
+          "ok": true,
+          "status": 200,
+          "statusCategory": "ok",
           "finalUrl": "https://csm.fresnostate.edu/csci/",
           "error": null,
           "verification": null
@@ -4522,9 +4698,9 @@
         "admission": {
           "url": "https://studentaffairs.fresnostate.edu/are/futurestudent/freshmen/index.html",
           "source": "fresno-bs-cs:admission",
-          "ok": false,
-          "status": 503,
-          "statusCategory": "broken",
+          "ok": true,
+          "status": 200,
+          "statusCategory": "ok",
           "finalUrl": "https://studentaffairs.fresnostate.edu/are/futurestudent/freshmen/index.html",
           "error": null,
           "verification": null
@@ -4532,9 +4708,9 @@
         "international": {
           "url": "https://cge.fresnostate.edu/international/future/undergrad/index.html",
           "source": "fresno-bs-cs:international",
-          "ok": false,
-          "status": 503,
-          "statusCategory": "broken",
+          "ok": true,
+          "status": 200,
+          "statusCategory": "ok",
           "finalUrl": "https://cge.fresnostate.edu/international/future/undergrad/index.html",
           "error": null,
           "verification": null
@@ -4552,18 +4728,13 @@
       },
       "deadlineEvidence": [
         {
-          "source": "program",
-          "url": "https://csm.fresnostate.edu/csci/",
-          "status": 503,
-          "statusCategory": "broken",
-          "snippets": []
-        },
-        {
           "source": "admission",
           "url": "https://studentaffairs.fresnostate.edu/are/futurestudent/freshmen/index.html",
-          "status": 503,
-          "statusCategory": "broken",
-          "snippets": []
+          "status": 200,
+          "statusCategory": "ok",
+          "snippets": [
+            "Term Application Opens Deadline to Submit Fall 2026 NOW CLOSED Spring 2027 Not open for Freshman Fall 2027 ( Note : Applications may be started beginning August 1, but cannot be completed or submitted until October 1) August 1, 2026 January 15, 2027 Apply Now…"
+          ]
         }
       ],
       "deadlineComparison": {
@@ -4581,11 +4752,7 @@
         "newCandidateDeadlines": [],
         "candidateSources": []
       },
-      "issueReasons": [
-        "program-link-broken",
-        "admission-link-broken",
-        "international-link-broken"
-      ]
+      "issueReasons": []
     },
     {
       "id": "csumb-bs-cs",
@@ -4647,10 +4814,10 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
-            "Spring 2027 Term | Dates and Deadlines Dates and Deadlines for Applicants Dates and corresponding action item by column Dates Things to do July 1, 2026 Apply to CSUMB at Cal State Apply August 31, 2026 CSU priority application deadline O",
-            "ctober 1, 2026 Spring housing applications open for new students October 1, 2026 File your 27-28 FAFSA and add CSUMB to your 26-27 FAFSA October 9, 2026 Initial document deadline - submit all official documents (transcripts, test scores) December 1, 2026 CSUM…",
+            "Spring 2027 Term | Dates and Deadlines Dates and Deadlines for Applicants Dates and corresponding action item by column Dates Things to do July 1, 2026 Apply to CSUMB at Cal State Apply October 1, 2026 Spring housing applications open fo",
+            "r new students October 1, 2026 File your 27-28 FAFSA and add CSUMB to your 26-27 FAFSA October 9, 2026 Initial document deadline - submit all official documents (transcripts, test scores) December 15, 2026 CSUMB application deadline December 4, 2026 Deadline…",
             "2027 Deadline to submit final, official documents (transcripts, test scores) Students are admitted on a rolling basis Fall 2027 Application Deadlines Fall 2027 Dates and Deadlines Dates and Deadlines for Applicants Dates and corresponding action item by colum…",
-            "tober 1, 2026 - March 2, 2027 File your 27-28 FAFSA October 1, 2026 Submit your Fall 2027 application to CSUMB November 30, 2026 CSU priority application deadline February 15, 2027 Initial document deadline - submit all official documents (transcripts, test s…",
+            "tober 1, 2026 - March 2, 2027 File your 27-28 FAFSA October 1, 2026 Submit your Fall 2027 application to CSUMB February 15, 2027 CSUMB application deadline February 15, 2027 Initial document deadline - submit all official documents (transcripts, test scores)…",
             "rollment confirmation July 9, 2027 Deadline to submit official high school transcript with final grades and date of graduation Steps to Apply View All Programs Here’s a step-by-step look at the application process for first"
           ]
         }
@@ -4664,12 +4831,12 @@
         ],
         "detectedDeadlines": [
           {
-            "monthDay": "08-31",
+            "monthDay": "02-15",
             "occurrences": 1,
             "matchedCurrentRecord": false
           },
           {
-            "monthDay": "11-30",
+            "monthDay": "12-04",
             "occurrences": 1,
             "matchedCurrentRecord": false
           }
@@ -4679,23 +4846,23 @@
           "12-01"
         ],
         "newCandidateDeadlines": [
-          "08-31",
-          "11-30"
+          "02-15",
+          "12-04"
         ],
         "candidateSources": [
           {
-            "monthDay": "08-31",
-            "rawDate": "August 31, 2026",
+            "monthDay": "12-04",
+            "rawDate": "December 4, 2026",
             "source": "admission",
             "url": "https://csumb.edu/admissions-aid/how-to-apply/first-year/",
-            "snippet": "Spring 2027 Term | Dates and Deadlines Dates and Deadlines for Applicants Dates and corresponding action item by column Dates Things to do July 1, 2026 Apply to CSUMB at Cal State Apply August 31, 2026 CSU priority application deadline O"
+            "snippet": "r new students October 1, 2026 File your 27-28 FAFSA and add CSUMB to your 26-27 FAFSA October 9, 2026 Initial document deadline - submit all official documents (transcripts, test scores) December 15, 2026 CSUMB application deadline December 4, 2026 Deadline…"
           },
           {
-            "monthDay": "11-30",
-            "rawDate": "November 30, 2026",
+            "monthDay": "02-15",
+            "rawDate": "February 15, 2027",
             "source": "admission",
             "url": "https://csumb.edu/admissions-aid/how-to-apply/first-year/",
-            "snippet": "tober 1, 2026 - March 2, 2027 File your 27-28 FAFSA October 1, 2026 Submit your Fall 2027 application to CSUMB November 30, 2026 CSU priority application deadline February 15, 2027 Initial document deadline - submit all official documents (transcripts, test s…"
+            "snippet": "tober 1, 2026 - March 2, 2027 File your 27-28 FAFSA October 1, 2026 Submit your Fall 2027 application to CSUMB February 15, 2027 CSUMB application deadline February 15, 2027 Initial document deadline - submit all official documents (transcripts, test scores)…"
           }
         ]
       },
@@ -5154,35 +5321,43 @@
         "admission": {
           "url": "https://admission.stanford.edu/apply/",
           "source": "stanford-bs-cs:admission",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
+          "ok": false,
+          "status": null,
+          "statusCategory": "broken",
           "finalUrl": "https://admission.stanford.edu/apply/",
-          "error": null,
+          "error": "HTTPSConnectionPool(host='admission.stanford.edu', port=443): Max retries exceeded with url: /apply/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='admission.stanford.edu', port=443) at 0x7ff10984f6d0>, 'Connection to admission.stanford.edu timed out. (connect timeout=12)'))",
           "verification": null
         },
         "international": {
           "url": "https://admission.stanford.edu/apply/international/index.html",
           "source": "stanford-bs-cs:international",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
+          "ok": false,
+          "status": null,
+          "statusCategory": "broken",
           "finalUrl": "https://admission.stanford.edu/apply/international/index.html",
-          "error": null,
+          "error": "HTTPSConnectionPool(host='admission.stanford.edu', port=443): Max retries exceeded with url: /apply/international/index.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='admission.stanford.edu', port=443) at 0x7ff1095b2650>, 'Connection to admission.stanford.edu timed out. (connect timeout=12)'))",
           "verification": null
         },
         "apply": {
           "url": "https://admission.stanford.edu/apply/",
           "source": "stanford-bs-cs:apply",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
+          "ok": false,
+          "status": null,
+          "statusCategory": "broken",
           "finalUrl": "https://admission.stanford.edu/apply/",
-          "error": null,
+          "error": "HTTPSConnectionPool(host='admission.stanford.edu', port=443): Max retries exceeded with url: /apply/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='admission.stanford.edu', port=443) at 0x7ff1094f22d0>, 'Connection to admission.stanford.edu timed out. (connect timeout=12)'))",
           "verification": null
         }
       },
-      "deadlineEvidence": [],
+      "deadlineEvidence": [
+        {
+          "source": "admission",
+          "url": "https://admission.stanford.edu/apply/",
+          "status": null,
+          "statusCategory": "broken",
+          "snippets": []
+        }
+      ],
       "deadlineComparison": {
         "status": "no-date-candidates",
         "confidence": "low",
@@ -5198,7 +5373,11 @@
         "newCandidateDeadlines": [],
         "candidateSources": []
       },
-      "issueReasons": []
+      "issueReasons": [
+        "admission-link-broken",
+        "international-link-broken",
+        "apply-link-broken"
+      ]
     },
     {
       "id": "stanford-ms-cs",
@@ -5903,7 +6082,7 @@
           "snippets": [
             "Veterinary nursing has a deadline of March 1",
             "Engineering programs have a priority deadline of March 31",
-            "ations Parents/Guardians Counselors Alumni and Friends COMMUNICATION plus_icon Annual Security Report Construction Emergency Information Technology Marketing and Communications Purdue News Purdue Hotline Timely Warnings Last modified: September 21, 2026 Copyr…"
+            "/Guardians Counselors Alumni and Friends COMMUNICATION COMMUNICATION plus_icon Annual Security Report Construction Emergency Information Technology Marketing and Communications Purdue News Purdue Hotline Timely Warnings Last modified: December 1, 2026 Copyrig…"
           ]
         }
       ],
@@ -5974,11 +6153,11 @@
         "apply": {
           "url": "https://www.purdue.edu/gradschool/admissions/how-to-apply/index.html",
           "source": "purdue-ms-cs:apply",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
-          "finalUrl": "https://www.purdue.edu/academics/ogsps/admissions/how-to-apply/",
-          "error": null,
+          "ok": false,
+          "status": null,
+          "statusCategory": "broken",
+          "finalUrl": "https://www.purdue.edu/gradschool/admissions/how-to-apply/index.html",
+          "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
           "verification": null
         }
       },
@@ -6014,7 +6193,9 @@
         "newCandidateDeadlines": [],
         "candidateSources": []
       },
-      "issueReasons": []
+      "issueReasons": [
+        "apply-link-broken"
+      ]
     },
     {
       "id": "umich-bs-cs",
@@ -6499,15 +6680,6 @@
         }
       },
       "deadlineEvidence": [
-        {
-          "source": "program",
-          "url": "https://www.cs.cornell.edu/master-engineering-computer-science",
-          "status": 200,
-          "statusCategory": "ok",
-          "snippets": [
-            "Accepting applications for fall 2027 start Virtual information session November 4, 2026 7:30 p"
-          ]
-        },
         {
           "source": "admission",
           "url": "https://www.cs.cornell.edu/master-engineering-computer-science/apply",
@@ -7015,23 +7187,51 @@
           "verification": null
         }
       },
-      "deadlineEvidence": [],
+      "deadlineEvidence": [
+        {
+          "source": "admission",
+          "url": "https://admission.usc.edu/prospective-students/how-to-apply/",
+          "status": 200,
+          "statusCategory": "ok",
+          "snippets": [
+            "Apply by January 10, 2027 , for Regular Decision admission to most programs"
+          ]
+        }
+      ],
       "deadlineComparison": {
-        "status": "no-date-candidates",
-        "confidence": "low",
-        "recommendedAction": "watch",
+        "status": "mismatch",
+        "confidence": "medium",
+        "recommendedAction": "review",
         "currentDeadlines": [
           "01-15"
         ],
-        "detectedDeadlines": [],
+        "detectedDeadlines": [
+          {
+            "monthDay": "01-10",
+            "occurrences": 1,
+            "matchedCurrentRecord": false
+          }
+        ],
         "matchedDeadlines": [],
         "missingCurrentDeadlines": [
           "01-15"
         ],
-        "newCandidateDeadlines": [],
-        "candidateSources": []
+        "newCandidateDeadlines": [
+          "01-10"
+        ],
+        "candidateSources": [
+          {
+            "monthDay": "01-10",
+            "rawDate": "January 10, 2027",
+            "source": "admission",
+            "url": "https://admission.usc.edu/prospective-students/how-to-apply/",
+            "snippet": "Apply by January 10, 2027 , for Regular Decision admission to most programs"
+          }
+        ]
       },
-      "issueReasons": []
+      "issueReasons": [
+        "deadline-review"
+      ]
     },
     {
       "id": "usc-ms-cs",
@@ -7095,7 +7295,7 @@
           "snippets": [
             "Programs MASTER'S PROGRAMS Spring 2027 Semester: October 15, 2026* Fall 2027 Semester: December 15, 2026 (For Scholarship Consideration) January 15, 2027 (Final Deadline) *M",
             "DOCTORAL PROGRAMS Fall 2027 Semester: December 15, 2026 Master's & Doctoral Programs The Viterbi School of Engineering is one of the oldest professional schools on the USC campus and ranked amongst top",
-            "ow Friday, November 13, 2026 @ 12:30pm PT Prospective DEN@Viterbi Students: DEN Q&A and Tour Register Now Thurs, November 19, 2026 @ 12pm PT Limited Status: How to Get Started for Spring 2027 Register Now Graduate Program-Specific Spotlight Series Spotlight S…"
+            "Date/Time Topic Registration Weds, Dec 2, 2026 @ 12pm PT Limited Status: How to Get Started for Spring 2027 Register Now Weds, December 16, 2026 @ 12pm PT How to Apply: 2027 Semesters (online via DEN@Viterbi) Register Now Graduate Program-Specific Spotlight S…"
           ]
         }
       ],
@@ -7186,7 +7386,6 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
-            "Education Life as a Badger The Wisconsin Experience Student Center Check Your Application Status You Belong at UW–Madison Contact Us Home Apply as a First-Year Student November 1: Fall First-Year Early Action Deadline Materials due November 9",
             "First-Year Application and Materials Deadlines Fall Early Action Application Deadline: November 1 Materials Deadline: November 9 Decision Release: on or before January 31 Fall Regular Decision Application Deadline: January 15 Materials Deadline: January 22 De…",
             "terials Deadline: October 15 Decision Release: on or before December 31 Applications and all required application materials must arrive in our office by 11:59 p",
             "You’ll receive your admissions decision earlier but will not be required to commit until the national deadline of May 1",
@@ -7219,43 +7418,19 @@
             "monthDay": "10-01",
             "occurrences": 1,
             "matchedCurrentRecord": true
-          },
-          {
-            "monthDay": "11-01",
-            "occurrences": 1,
-            "matchedCurrentRecord": true
-          },
-          {
-            "monthDay": "11-09",
-            "occurrences": 1,
-            "matchedCurrentRecord": false
           }
         ],
         "matchedDeadlines": [
           "01-15",
-          "10-01",
+          "10-01"
+        ],
+        "missingCurrentDeadlines": [
           "11-01"
         ],
-        "missingCurrentDeadlines": [],
         "newCandidateDeadlines": [
-          "01-22",
-          "11-09"
+          "01-22"
         ],
         "candidateSources": [
-          {
-            "monthDay": "11-01",
-            "rawDate": "November 1",
-            "source": "admission",
-            "url": "https://admissions.wisc.edu/apply-as-a-freshman/",
-            "snippet": "Education Life as a Badger The Wisconsin Experience Student Center Check Your Application Status You Belong at UW–Madison Contact Us Home Apply as a First-Year Student November 1: Fall First-Year Early Action Deadline Materials due November 9"
-          },
-          {
-            "monthDay": "11-09",
-            "rawDate": "November 9",
-            "source": "admission",
-            "url": "https://admissions.wisc.edu/apply-as-a-freshman/",
-            "snippet": "Education Life as a Badger The Wisconsin Experience Student Center Check Your Application Status You Belong at UW–Madison Contact Us Home Apply as a First-Year Student November 1: Fall First-Year Early Action Deadline Materials due November 9"
-          },
           {
             "monthDay": "01-15",
             "rawDate": "January 15",
@@ -7317,9 +7492,9 @@
           "url": "https://grad.wisc.edu/apply/requirements/",
           "source": "wisc-ms-cs:international",
           "ok": true,
-          "status": 200,
+          "status": 202,
           "statusCategory": "ok",
-          "finalUrl": "https://info.grad.wisc.edu/requirements-for-admission",
+          "finalUrl": "https://grad.wisc.edu/apply/requirements/",
           "error": null,
           "verification": null
         },
@@ -7327,22 +7502,14 @@
           "url": "https://grad.wisc.edu/apply/",
           "source": "wisc-ms-cs:apply",
           "ok": true,
-          "status": 200,
+          "status": 202,
           "statusCategory": "ok",
           "finalUrl": "https://grad.wisc.edu/apply/",
           "error": null,
           "verification": null
         }
       },
-      "deadlineEvidence": [
-        {
-          "source": "admission",
-          "url": "https://www.cs.wisc.edu/graduate/admissions/",
-          "status": 404,
-          "statusCategory": "broken",
-          "snippets": []
-        }
-      ],
+      "deadlineEvidence": [],
       "deadlineComparison": {
         "status": "no-date-candidates",
         "confidence": "low",
@@ -7612,9 +7779,9 @@
             "Dates, Deadlines, and Checklist Early Decision applications are due November 2",
             "Regular Decision applications are due January 4",
             "Transfer applications are due March 15",
-            "Early Decision Deadlines Toggle Early August Common Application made available November 2 Application for Early Decision Early Decision Agreement High School Transcript First Quarter Grades (submit via O",
-            "ations CSS Profile FAFSA November 9 Glimpse Interviews (optional) November 15 Additional Financial Aid Documents (like your taxes) Mid-December Decisions released Regular Decision Deadlines Toggle Early August Common Application made available January 4 Appli…",
-            "Deadlines Early Decision : November 2 Regular Decision : January 4 Transfer Applicants : Submit between February 1 and March 15 (no early submissions accepted) Learn more about art supplem"
+            "Early Decision Deadlines Toggle Early August Common Application made available November 2 Application for Early Decision Early Decision Agreement High School Transcript First Quarter Grades / Progress Re",
+            "due November 20 or as soon as grades are available) Secondary School Report with Counselor Recommendation Two Teacher Recommendations SAT and/or ACT Scores (optional, last day to take",
+            "ations CSS Profile FAFSA November 9 Glimpse Interviews (optional) November 15 Additional Financial Aid Documents (like your taxes) Mid-December Decisions released Regular Decision Deadlines Toggle Early August Common Application made available January 4 Appli…"
           ]
         }
       ],
@@ -7641,6 +7808,11 @@
             "monthDay": "11-02",
             "occurrences": 1,
             "matchedCurrentRecord": true
+          },
+          {
+            "monthDay": "11-20",
+            "occurrences": 1,
+            "matchedCurrentRecord": false
           }
         ],
         "matchedDeadlines": [
@@ -7649,7 +7821,8 @@
         ],
         "missingCurrentDeadlines": [],
         "newCandidateDeadlines": [
-          "03-15"
+          "03-15",
+          "11-20"
         ],
         "candidateSources": [
           {
@@ -7672,6 +7845,13 @@
             "source": "admission",
             "url": "https://admissions.duke.edu/apply/",
             "snippet": "Transfer applications are due March 15"
+          },
+          {
+            "monthDay": "11-20",
+            "rawDate": "November 20",
+            "source": "admission",
+            "url": "https://admissions.duke.edu/apply/",
+            "snippet": "due November 20 or as soon as grades are available) Secondary School Report with Counselor Recommendation Two Teacher Recommendations SAT and/or ACT Scores (optional, last day to take"
           }
         ]
       },
@@ -8360,7 +8540,7 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
-            "In celebration of Homecoming, we are waiving our application fee from now until the November 1 Early Action freshman application deadline",
+            "We are waiving our application fee from now until the December 1 Early Action II freshman application deadline",
             "Students who submit a completed application by one of the three deadlines will receive an admissions decision by a specific date: November 1: Early Action I Deadline will receive an admission decision no later than January 31 December 1: Early Action II Deadl…",
             "adline will receive an admission decision no later than March 31 Students whose admission applications are complete by the deadlines listed above will receive full consideration for the University Honors Program and scholarships"
           ]
@@ -8385,25 +8565,37 @@
             "monthDay": "11-01",
             "occurrences": 1,
             "matchedCurrentRecord": true
+          },
+          {
+            "monthDay": "12-01",
+            "occurrences": 1,
+            "matchedCurrentRecord": true
           }
         ],
         "matchedDeadlines": [
-          "11-01"
+          "11-01",
+          "12-01"
         ],
         "missingCurrentDeadlines": [
-          "01-01",
-          "12-01"
+          "01-01"
         ],
         "newCandidateDeadlines": [
           "01-31"
         ],
         "candidateSources": [
           {
+            "monthDay": "12-01",
+            "rawDate": "December 1",
+            "source": "admission",
+            "url": "https://admissions.tc.umn.edu/admissions/freshman-admission-university-minnesota-twin-cities",
+            "snippet": "We are waiving our application fee from now until the December 1 Early Action II freshman application deadline"
+          },
+          {
             "monthDay": "11-01",
             "rawDate": "November 1",
             "source": "admission",
             "url": "https://admissions.tc.umn.edu/admissions/freshman-admission-university-minnesota-twin-cities",
-            "snippet": "In celebration of Homecoming, we are waiving our application fee from now until the November 1 Early Action freshman application deadline"
+            "snippet": "Students who submit a completed application by one of the three deadlines will receive an admissions decision by a specific date: November 1: Early Action I Deadline will receive an admission decision no later than January 31 December 1: Early Action II Deadl…"
           },
           {
             "monthDay": "01-31",
@@ -8796,9 +8988,9 @@
         "admission": {
           "url": "https://admission.rice.edu/apply",
           "source": "rice-ba-cs:admission",
-          "ok": false,
-          "status": 406,
-          "statusCategory": "broken",
+          "ok": true,
+          "status": 200,
+          "statusCategory": "ok",
           "finalUrl": "https://admission.rice.edu/apply",
           "error": null,
           "verification": null
@@ -8816,23 +9008,15 @@
         "apply": {
           "url": "https://admission.rice.edu/apply",
           "source": "rice-ba-cs:apply",
-          "ok": false,
-          "status": 406,
-          "statusCategory": "broken",
+          "ok": true,
+          "status": 200,
+          "statusCategory": "ok",
           "finalUrl": "https://admission.rice.edu/apply",
           "error": null,
           "verification": null
         }
       },
-      "deadlineEvidence": [
-        {
-          "source": "admission",
-          "url": "https://admission.rice.edu/apply",
-          "status": 406,
-          "statusCategory": "broken",
-          "snippets": []
-        }
-      ],
+      "deadlineEvidence": [],
       "deadlineComparison": {
         "status": "no-date-candidates",
         "confidence": "low",
@@ -8848,10 +9032,7 @@
         "newCandidateDeadlines": [],
         "candidateSources": []
       },
-      "issueReasons": [
-        "admission-link-broken",
-        "apply-link-broken"
-      ]
+      "issueReasons": []
     },
     {
       "id": "rice-mcs",
@@ -8918,8 +9099,8 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
-            "E PROGRAMS Intelligent, 2025 TOP UNIVERSITY FOR TECHNICAL SKILLS CodeSignal's 2024 University Ranking Report GET MORE INFORMATION VIEW ADMISSIONS REQUIREMENTS Apply for Rice MCS's Spring 2027 Intake For Spring 2027, the final application deadline to submit al…",
-            "GET MORE INFORMATION VIEW STUDENT EXPERIENCE Body Important Dates SESSION EARLY APPLICATION DEADLINE (Scholarship eligibility) APPLICATION DEADLINE CLASSES START FALL 2026 May 1, 2026 June 15, 2026 August 24, 2026 SPRING 2027 October 1, 2026 November 1, 2026…"
+            "E PROGRAMS Intelligent, 2025 TOP UNIVERSITY FOR TECHNICAL SKILLS CodeSignal's 2024 University Ranking Report GET MORE INFORMATION VIEW ADMISSIONS REQUIREMENTS Apply for Rice MCS's Summer 2027 Intake For Summer 2027, the final application deadline to submit al…",
+            "GET MORE INFORMATION VIEW STUDENT EXPERIENCE Body Important Dates SESSION EARLY APPLICATION DEADLINE (Scholarship eligibility) APPLICATION DEADLINE CLASSES START SUMMER 2027 March 1, 2027 March 1, 2027 May 3, 2027 FALL 2027 May 1, 2027 June 15, 2027 August 23…"
           ]
         },
         {
@@ -8928,10 +9109,10 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
-            "GRADUATE PROGRAMS > ONLINE MCS > ADMISSIONS TOP-RANKED, IMMERSIVE ONLINE MASTER OF COMPUTER SCIENCE Admissions Requirements for the Online Master of Computer Science Apply for the Spring 2027 cohort by November 1, 2026",
-            "APPLY NOW GET MORE INFORMATION Body Online Master of Computer Science Degree Requirements UPCOMING DEADLINE: Apply to the Spring 2027 cohort by November 1, 2026",
-            "Upcoming Deadlines Fall 2026 Classes Start: August 24, 2026 Spring 2027 Application Deadline: November 1, 2026 Spring 2027 Classes Start: January 11, 2027 APPLY NOW Body What career-relevant skills and knowledge will I learn from Rice’s MCS program",
-            "LEARN MORE (opens in a new tab) SEE MORE RECOMMENDED COURSES Body Important Dates SESSION EARLY APPLICATION DEADLINE (SCHOLARSHIP ELIGIBILITY) APPLICATION DEADLINE CLASSES START FALL 2026 May 1, 2026 June 15, 2026 August 24, 2026 SPRING 2027 October 1, 2026 N…"
+            "GRADUATE PROGRAMS > ONLINE MCS > ADMISSIONS TOP-RANKED, IMMERSIVE ONLINE MASTER OF COMPUTER SCIENCE Admissions Requirements for the Online Master of Computer Science Apply for the Summer 2027 cohort by March 1, 2027",
+            "APPLY NOW GET MORE INFORMATION Body Online Master of Computer Science Degree Requirements UPCOMING DEADLINE: Apply to the Summer 2027 cohort by March 1, 2027",
+            "Upcoming Deadlines Summer 2027 Application & Scholarship Deadline: March 1, 2027 Summer 2027 Classes Start: May 3, 2027 Fall 2027 Scholarship Deadline: May 1, 2027 Fall 2027 Application Deadline: June 15, 2027 Fall 2027 Classes Start: August 23, 2027 Spring 2…",
+            "027 Spring 2028 Classes Start: January 10, 2028 APPLY NOW Body What career-relevant skills and knowledge will I learn from Rice’s MCS program"
           ]
         }
       ],
@@ -8945,97 +9126,59 @@
         ],
         "detectedDeadlines": [
           {
-            "monthDay": "05-01",
+            "monthDay": "03-01",
             "occurrences": 2,
-            "matchedCurrentRecord": true
+            "matchedCurrentRecord": false
           },
           {
             "monthDay": "06-15",
-            "occurrences": 2,
+            "occurrences": 1,
             "matchedCurrentRecord": true
           },
           {
-            "monthDay": "08-24",
-            "occurrences": 2,
-            "matchedCurrentRecord": false
-          },
-          {
-            "monthDay": "01-11",
-            "occurrences": 1,
-            "matchedCurrentRecord": false
-          },
-          {
-            "monthDay": "11-01",
+            "monthDay": "08-23",
             "occurrences": 1,
             "matchedCurrentRecord": false
           }
         ],
         "matchedDeadlines": [
-          "05-01",
           "06-15"
         ],
-        "missingCurrentDeadlines": [],
+        "missingCurrentDeadlines": [
+          "05-01"
+        ],
         "newCandidateDeadlines": [
-          "01-11",
-          "08-24",
-          "11-01"
+          "03-01",
+          "08-23"
         ],
         "candidateSources": [
           {
-            "monthDay": "05-01",
-            "rawDate": "May 1, 2026",
+            "monthDay": "03-01",
+            "rawDate": "March 1, 2027",
             "source": "program",
             "url": "https://csweb.rice.edu/academics/graduate-programs/online-mcs",
-            "snippet": "GET MORE INFORMATION VIEW STUDENT EXPERIENCE Body Important Dates SESSION EARLY APPLICATION DEADLINE (Scholarship eligibility) APPLICATION DEADLINE CLASSES START FALL 2026 May 1, 2026 June 15, 2026 August 24, 2026 SPRING 2027 October 1, 2026 November 1, 2026…"
+            "snippet": "GET MORE INFORMATION VIEW STUDENT EXPERIENCE Body Important Dates SESSION EARLY APPLICATION DEADLINE (Scholarship eligibility) APPLICATION DEADLINE CLASSES START SUMMER 2027 March 1, 2027 March 1, 2027 May 3, 2027 FALL 2027 May 1, 2027 June 15, 2027 August 23…"
+          },
+          {
+            "monthDay": "03-01",
+            "rawDate": "March 1, 2027",
+            "source": "admission",
+            "url": "https://csweb.rice.edu/academics/graduate-programs/online-mcs/admissions",
+            "snippet": "APPLY NOW GET MORE INFORMATION Body Online Master of Computer Science Degree Requirements UPCOMING DEADLINE: Apply to the Summer 2027 cohort by March 1, 2027"
           },
           {
             "monthDay": "06-15",
-            "rawDate": "June 15, 2026",
-            "source": "program",
-            "url": "https://csweb.rice.edu/academics/graduate-programs/online-mcs",
-            "snippet": "GET MORE INFORMATION VIEW STUDENT EXPERIENCE Body Important Dates SESSION EARLY APPLICATION DEADLINE (Scholarship eligibility) APPLICATION DEADLINE CLASSES START FALL 2026 May 1, 2026 June 15, 2026 August 24, 2026 SPRING 2027 October 1, 2026 November 1, 2026…"
-          },
-          {
-            "monthDay": "08-24",
-            "rawDate": "August 24, 2026",
-            "source": "program",
-            "url": "https://csweb.rice.edu/academics/graduate-programs/online-mcs",
-            "snippet": "GET MORE INFORMATION VIEW STUDENT EXPERIENCE Body Important Dates SESSION EARLY APPLICATION DEADLINE (Scholarship eligibility) APPLICATION DEADLINE CLASSES START FALL 2026 May 1, 2026 June 15, 2026 August 24, 2026 SPRING 2027 October 1, 2026 November 1, 2026…"
-          },
-          {
-            "monthDay": "11-01",
-            "rawDate": "November 1, 2026",
+            "rawDate": "June 15, 2027",
             "source": "admission",
             "url": "https://csweb.rice.edu/academics/graduate-programs/online-mcs/admissions",
-            "snippet": "APPLY NOW GET MORE INFORMATION Body Online Master of Computer Science Degree Requirements UPCOMING DEADLINE: Apply to the Spring 2027 cohort by November 1, 2026"
+            "snippet": "Upcoming Deadlines Summer 2027 Application & Scholarship Deadline: March 1, 2027 Summer 2027 Classes Start: May 3, 2027 Fall 2027 Scholarship Deadline: May 1, 2027 Fall 2027 Application Deadline: June 15, 2027 Fall 2027 Classes Start: August 23, 2027 Spring 2…"
           },
           {
-            "monthDay": "08-24",
-            "rawDate": "August 24, 2026",
+            "monthDay": "08-23",
+            "rawDate": "August 23, 2027",
             "source": "admission",
             "url": "https://csweb.rice.edu/academics/graduate-programs/online-mcs/admissions",
-            "snippet": "Upcoming Deadlines Fall 2026 Classes Start: August 24, 2026 Spring 2027 Application Deadline: November 1, 2026 Spring 2027 Classes Start: January 11, 2027 APPLY NOW Body What career-relevant skills and knowledge will I learn from Rice’s MCS program"
-          },
-          {
-            "monthDay": "01-11",
-            "rawDate": "January 11, 2027",
-            "source": "admission",
-            "url": "https://csweb.rice.edu/academics/graduate-programs/online-mcs/admissions",
-            "snippet": "Upcoming Deadlines Fall 2026 Classes Start: August 24, 2026 Spring 2027 Application Deadline: November 1, 2026 Spring 2027 Classes Start: January 11, 2027 APPLY NOW Body What career-relevant skills and knowledge will I learn from Rice’s MCS program"
-          },
-          {
-            "monthDay": "05-01",
-            "rawDate": "May 1, 2026",
-            "source": "admission",
-            "url": "https://csweb.rice.edu/academics/graduate-programs/online-mcs/admissions",
-            "snippet": "LEARN MORE (opens in a new tab) SEE MORE RECOMMENDED COURSES Body Important Dates SESSION EARLY APPLICATION DEADLINE (SCHOLARSHIP ELIGIBILITY) APPLICATION DEADLINE CLASSES START FALL 2026 May 1, 2026 June 15, 2026 August 24, 2026 SPRING 2027 October 1, 2026 N…"
-          },
-          {
-            "monthDay": "06-15",
-            "rawDate": "June 15, 2026",
-            "source": "admission",
-            "url": "https://csweb.rice.edu/academics/graduate-programs/online-mcs/admissions",
-            "snippet": "LEARN MORE (opens in a new tab) SEE MORE RECOMMENDED COURSES Body Important Dates SESSION EARLY APPLICATION DEADLINE (SCHOLARSHIP ELIGIBILITY) APPLICATION DEADLINE CLASSES START FALL 2026 May 1, 2026 June 15, 2026 August 24, 2026 SPRING 2027 October 1, 2026 N…"
+            "snippet": "Upcoming Deadlines Summer 2027 Application & Scholarship Deadline: March 1, 2027 Summer 2027 Classes Start: May 3, 2027 Fall 2027 Scholarship Deadline: May 1, 2027 Fall 2027 Application Deadline: June 15, 2027 Fall 2027 Classes Start: August 23, 2027 Spring 2…"
           }
         ]
       },
@@ -9191,9 +9334,9 @@
         "admission": {
           "url": "https://gsas.harvard.edu/apply/applying-degree-programs",
           "source": "harvard-phd-cs:admission",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
+          "ok": false,
+          "status": 403,
+          "statusCategory": "protected",
           "finalUrl": "https://gsas.harvard.edu/apply/applying-degree-programs",
           "error": null,
           "verification": null
@@ -9201,9 +9344,9 @@
         "international": {
           "url": "https://gsas.harvard.edu/apply/applying-degree-programs/english-proficiency",
           "source": "harvard-phd-cs:international",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
+          "ok": false,
+          "status": 403,
+          "statusCategory": "protected",
           "finalUrl": "https://gsas.harvard.edu/apply/applying-degree-programs/english-proficiency",
           "error": null,
           "verification": null
@@ -9211,15 +9354,23 @@
         "apply": {
           "url": "https://gsas.harvard.edu/apply",
           "source": "harvard-phd-cs:apply",
-          "ok": true,
-          "status": 200,
-          "statusCategory": "ok",
+          "ok": false,
+          "status": 403,
+          "statusCategory": "protected",
           "finalUrl": "https://gsas.harvard.edu/apply",
           "error": null,
           "verification": null
         }
       },
-      "deadlineEvidence": [],
+      "deadlineEvidence": [
+        {
+          "source": "admission",
+          "url": "https://gsas.harvard.edu/apply/applying-degree-programs",
+          "status": 403,
+          "statusCategory": "protected",
+          "snippets": []
+        }
+      ],
       "deadlineComparison": {
         "status": "no-date-candidates",
         "confidence": "low",
@@ -9235,7 +9386,11 @@
         "newCandidateDeadlines": [],
         "candidateSources": []
       },
-      "issueReasons": []
+      "issueReasons": [
+        "admission-link-protected",
+        "international-link-protected",
+        "apply-link-protected"
+      ]
     },
     {
       "id": "yale-bs-cs",
@@ -10003,8 +10158,8 @@
             "The Binding Early Decision deadline is November 1 and the Regular Decision deadline is January 2",
             "About Early Decision Early Decision (ED) is an early admission round in which students submit their application by November 1 and receive an admission decision by mid-December",
             "About Regular Decision Regular Decision (RD) is an admission round in which students submit their application by January 1 and receive an admission decision by late March or early April, and, if admitted, have until May 1 to either accept or decl",
-            "February Last date for testing Information regarding testing policy March 1 Transfer Application due March 1 Application Fee or Fee Waiver due March 1 Financial Aid application materials due Mid-May Transfer admission notification",
-            "Early Decision Timeline November 1 Early Decision Application due November 1 Financial Aid application materials due November 1 Application Fee or Fee Waiver due Early November Last date for testing"
+            "March 1 Transfer Application due",
+            "March 1 Application Fee or Fee Waiver due"
           ]
         }
       ],
@@ -10060,7 +10215,7 @@
             "rawDate": "March 1",
             "source": "admission",
             "url": "https://admissions.dartmouth.edu/apply-dartmouth",
-            "snippet": "February Last date for testing Information regarding testing policy March 1 Transfer Application due March 1 Application Fee or Fee Waiver due March 1 Financial Aid application materials due Mid-May Transfer admission notification"
+            "snippet": "March 1 Transfer Application due"
           }
         ]
       },
@@ -10084,7 +10239,7 @@
           "ok": true,
           "status": 200,
           "statusCategory": "ok",
-          "finalUrl": "https://web.cs.dartmouth.edu/graduate/graduate-admissions/masters-computer-science",
+          "finalUrl": "https://web.cs.dartmouth.edu/graduate/apply-graduate-programs/masters-computer-science",
           "error": null,
           "verification": null
         },
@@ -10126,24 +10281,52 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
-            "Apply Here Computer Science Department Website Application Deadline: December 15 Degrees Offered: MS 4+1, MS, PhD Main menu Dartmouth College Click to Close Guarini School of Graduate and Advanced Studies About Click to Open About the Guarini Scho"
+            "Questions About the Admissions Process Attend an information session General admissions information Admissions FAQ Apply Here Computer Science Department Website MS Application Deadline: December 15 PhD Application Deadline: December 31 PhD Priority Deadline:…"
           ]
         }
       ],
       "deadlineComparison": {
-        "status": "no-date-candidates",
-        "confidence": "low",
+        "status": "partial-match",
+        "confidence": "medium",
         "recommendedAction": "watch",
         "currentDeadlines": [
           "12-15"
         ],
-        "detectedDeadlines": [],
-        "matchedDeadlines": [],
-        "missingCurrentDeadlines": [
+        "detectedDeadlines": [
+          {
+            "monthDay": "12-15",
+            "occurrences": 1,
+            "matchedCurrentRecord": true
+          },
+          {
+            "monthDay": "12-31",
+            "occurrences": 1,
+            "matchedCurrentRecord": false
+          }
+        ],
+        "matchedDeadlines": [
           "12-15"
         ],
-        "newCandidateDeadlines": [],
-        "candidateSources": []
+        "missingCurrentDeadlines": [],
+        "newCandidateDeadlines": [
+          "12-31"
+        ],
+        "candidateSources": [
+          {
+            "monthDay": "12-15",
+            "rawDate": "December 15",
+            "source": "admission",
+            "url": "https://graduate.dartmouth.edu/admissions/programs/computer-science",
+            "snippet": "Questions About the Admissions Process Attend an information session General admissions information Admissions FAQ Apply Here Computer Science Department Website MS Application Deadline: December 15 PhD Application Deadline: December 31 PhD Priority Deadline:…"
+          },
+          {
+            "monthDay": "12-31",
+            "rawDate": "December 31",
+            "source": "admission",
+            "url": "https://graduate.dartmouth.edu/admissions/programs/computer-science",
+            "snippet": "Questions About the Admissions Process Attend an information session General admissions information Admissions FAQ Apply Here Computer Science Department Website MS Application Deadline: December 15 PhD Application Deadline: December 31 PhD Priority Deadline:…"
+          }
+        ]
       },
       "issueReasons": []
     },
@@ -10207,24 +10390,52 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
-            "Apply Here Computer Science Department Website Application Deadline: December 15 Degrees Offered: MS 4+1, MS, PhD Main menu Dartmouth College Click to Close Guarini School of Graduate and Advanced Studies About Click to Open About the Guarini Scho"
+            "Questions About the Admissions Process Attend an information session General admissions information Admissions FAQ Apply Here Computer Science Department Website MS Application Deadline: December 15 PhD Application Deadline: December 31 PhD Priority Deadline:…"
           ]
         }
       ],
       "deadlineComparison": {
-        "status": "no-date-candidates",
-        "confidence": "low",
+        "status": "partial-match",
+        "confidence": "medium",
         "recommendedAction": "watch",
         "currentDeadlines": [
           "12-15"
         ],
-        "detectedDeadlines": [],
-        "matchedDeadlines": [],
-        "missingCurrentDeadlines": [
+        "detectedDeadlines": [
+          {
+            "monthDay": "12-15",
+            "occurrences": 1,
+            "matchedCurrentRecord": true
+          },
+          {
+            "monthDay": "12-31",
+            "occurrences": 1,
+            "matchedCurrentRecord": false
+          }
+        ],
+        "matchedDeadlines": [
           "12-15"
         ],
-        "newCandidateDeadlines": [],
-        "candidateSources": []
+        "missingCurrentDeadlines": [],
+        "newCandidateDeadlines": [
+          "12-31"
+        ],
+        "candidateSources": [
+          {
+            "monthDay": "12-15",
+            "rawDate": "December 15",
+            "source": "admission",
+            "url": "https://graduate.dartmouth.edu/admissions/programs/computer-science",
+            "snippet": "Questions About the Admissions Process Attend an information session General admissions information Admissions FAQ Apply Here Computer Science Department Website MS Application Deadline: December 15 PhD Application Deadline: December 31 PhD Priority Deadline:…"
+          },
+          {
+            "monthDay": "12-31",
+            "rawDate": "December 31",
+            "source": "admission",
+            "url": "https://graduate.dartmouth.edu/admissions/programs/computer-science",
+            "snippet": "Questions About the Admissions Process Attend an information session General admissions information Admissions FAQ Apply Here Computer Science Department Website MS Application Deadline: December 15 PhD Application Deadline: December 31 PhD Priority Deadline:…"
+          }
+        ]
       },
       "issueReasons": []
     },
@@ -10433,51 +10644,23 @@
           "verification": null
         }
       },
-      "deadlineEvidence": [
-        {
-          "source": "program",
-          "url": "https://www.cs.jhu.edu/undergraduate-studies/",
-          "status": 200,
-          "statusCategory": "ok",
-          "snippets": [
-            "Apply by Feb 15 for master’s in computer science and security informatics"
-          ]
-        }
-      ],
+      "deadlineEvidence": [],
       "deadlineComparison": {
-        "status": "mismatch",
-        "confidence": "medium",
-        "recommendedAction": "review",
+        "status": "no-date-candidates",
+        "confidence": "low",
+        "recommendedAction": "watch",
         "currentDeadlines": [
           "01-02"
         ],
-        "detectedDeadlines": [
-          {
-            "monthDay": "02-15",
-            "occurrences": 1,
-            "matchedCurrentRecord": false
-          }
-        ],
+        "detectedDeadlines": [],
         "matchedDeadlines": [],
         "missingCurrentDeadlines": [
           "01-02"
         ],
-        "newCandidateDeadlines": [
-          "02-15"
-        ],
-        "candidateSources": [
-          {
-            "monthDay": "02-15",
-            "rawDate": "Feb 15",
-            "source": "program",
-            "url": "https://www.cs.jhu.edu/undergraduate-studies/",
-            "snippet": "Apply by Feb 15 for master’s in computer science and security informatics"
-          }
-        ]
+        "newCandidateDeadlines": [],
+        "candidateSources": []
       },
-      "issueReasons": [
-        "deadline-review"
-      ]
+      "issueReasons": []
     },
     {
       "id": "jhu-ms-cs",
@@ -10544,7 +10727,6 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
-            "Apply by Feb 15 for master’s in computer science and security informatics",
             "Application deadlines October 1 for spring 2027 admission February 15 for fall 2027 admission Average time to degree completion 3 semesters Tuition $68,670 annually / $34,335 per semester More details here Funding support More details here FAQs Learn more he"
           ]
         }
@@ -10559,30 +10741,19 @@
         ],
         "detectedDeadlines": [
           {
-            "monthDay": "02-15",
-            "occurrences": 1,
-            "matchedCurrentRecord": true
-          },
-          {
             "monthDay": "10-01",
             "occurrences": 1,
             "matchedCurrentRecord": true
           }
         ],
         "matchedDeadlines": [
-          "02-15",
           "10-01"
         ],
-        "missingCurrentDeadlines": [],
+        "missingCurrentDeadlines": [
+          "02-15"
+        ],
         "newCandidateDeadlines": [],
         "candidateSources": [
-          {
-            "monthDay": "02-15",
-            "rawDate": "Feb 15",
-            "source": "program",
-            "url": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/",
-            "snippet": "Apply by Feb 15 for master’s in computer science and security informatics"
-          },
           {
             "monthDay": "10-01",
             "rawDate": "October 1",
@@ -11456,6 +11627,7 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
+            "Early Action Grace Period Extended Due to high application volume and processing times, we are extending the Early Action grace period for students who applied by November 1",
             "Undergraduate Campuses Important Dates Application for Admission Fall and Summer: Available August 1 Spring: Available June 1 For Early Action: Apply by November 1 in order to receive a decision by December 24 Recommended submission deadline for all applicati…",
             "If you have applied to the Accelerated Premedical-Medical Program , SAT or ACT scores are required for consideration and and must be submitted by program's October 13 deadline"
           ]
@@ -11636,7 +11808,7 @@
           "status": 200,
           "statusCategory": "ok",
           "finalUrl": "https://www.cs.rutgers.edu/academics/undergraduate/why-computer-science",
-          "error": "TLS certificate verification failed; retried without verification.",
+          "error": null,
           "verification": null
         },
         "admission": {
@@ -12115,44 +12287,40 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
-            "sions Requirements Application Instructions Majors With Special Requirements Application Checklist Test-Optional Policy Costs & Aid Scholarships Early Action FAQ Important Dates & Deadlines All Admissions Dates & Deadlines August 1 Common Application Opens No…"
+            "sions Requirements Application Instructions Majors With Special Requirements Application Checklist Test-Optional Policy Costs & Aid Scholarships Early Action FAQ Important Dates & Deadlines All Admissions Dates & Deadlines January 15 Regular Decision Deadline…"
           ]
         }
       ],
       "deadlineComparison": {
-        "status": "mismatch",
-        "confidence": "medium",
-        "recommendedAction": "review",
+        "status": "matched",
+        "confidence": "high",
+        "recommendedAction": "none",
         "currentDeadlines": [
           "01-15"
         ],
         "detectedDeadlines": [
           {
-            "monthDay": "08-01",
+            "monthDay": "01-15",
             "occurrences": 1,
-            "matchedCurrentRecord": false
+            "matchedCurrentRecord": true
           }
         ],
-        "matchedDeadlines": [],
-        "missingCurrentDeadlines": [
+        "matchedDeadlines": [
           "01-15"
         ],
-        "newCandidateDeadlines": [
-          "08-01"
-        ],
+        "missingCurrentDeadlines": [],
+        "newCandidateDeadlines": [],
         "candidateSources": [
           {
-            "monthDay": "08-01",
-            "rawDate": "August 1",
+            "monthDay": "01-15",
+            "rawDate": "January 15",
             "source": "admission",
             "url": "https://www.umass.edu/admissions/first-year-students",
-            "snippet": "sions Requirements Application Instructions Majors With Special Requirements Application Checklist Test-Optional Policy Costs & Aid Scholarships Early Action FAQ Important Dates & Deadlines All Admissions Dates & Deadlines August 1 Common Application Opens No…"
+            "snippet": "sions Requirements Application Instructions Majors With Special Requirements Application Checklist Test-Optional Policy Costs & Aid Scholarships Early Action FAQ Important Dates & Deadlines All Admissions Dates & Deadlines January 15 Regular Decision Deadline…"
           }
         ]
       },
-      "issueReasons": [
-        "deadline-review"
-      ]
+      "issueReasons": []
     },
     {
       "id": "umass-ms-cs",
@@ -12728,8 +12896,8 @@
             " Preferred last day to take the ACT* November 1, 2026 â Blair School of Music Application deadline November 1, 2026 Â âÂ Deadline for completed application Mid-DecemberÂ â Admission decisions available December 31, 2026 â Deadline for matriculation…",
             ", 2026 â Priority filing deadline for CSS Profile and FAFSA December 1, 2026 â Deadline for completedÂ merit scholarship applications Mid-December 2026 â Preliminary financial aid offers available Late March 2027 â Updated financial aid offers availab…",
             "ision II ADMISSIONS December 5, 2026 â Preferred last day to take the SAT Reasoning Test* December 12, 2026 â Preferred last day to take the ACT* December 1, 2026 â Priority deadline for Blair School of Music applicants January 1, 2027 Â â Deadline fo…",
-            "triculation deposit FINANCIAL AIDÂ AND MERIT SCHOLARSHIPS December 1, 2026 â Deadline for completedÂ merit scholarship applications January 1, 2027 â Priority filing deadline for submitting CSS Profile and FAFSA Mid-February 2027 â Preliminary financial…",
-            "DMISSIONS December 5, 2026 â Preferred last day to take the SAT Reasoning Test* December 13, 2026 â Preferred last day to take the ACT* December 1, 2026 â Priority deadline for Blair School of Music applicants January 1, 2027 Â â Deadline for complete…"
+            "triculation deposit FINANCIAL AIDÂ AND MERIT SCHOLARSHIPS December 1, 2026 â Deadline for completedÂ merit scholarship applications January 15, 2027 â Priority filing deadline for submitting CSS Profile and FAFSA (extended from January 1) Mid-February 202…",
+            "Regular Decision ADMISSIONS December 5, 2026 â Preferred last day to take the SAT Reasoning Test* December 13, 2026 â Preferred last day to take the ACT* December 1, 2026 â Priority deadline for Blair School of Music applicants January 1, 2027 Â â Dea…"
           ]
         }
       ],
@@ -12832,17 +13000,17 @@
           "ok": true,
           "status": 200,
           "statusCategory": "ok",
-          "finalUrl": "https://engineering.vanderbilt.edu/departments/computer-science/graduate/admissions-requirements/",
+          "finalUrl": "https://computing.vanderbilt.edu/graduate-programs/",
           "error": null,
           "verification": null
         },
         "international": {
           "url": "https://engineering.vanderbilt.edu/graduate-admissions/",
           "source": "vanderbilt-ms-cs:international",
-          "ok": false,
-          "status": 404,
-          "statusCategory": "broken",
-          "finalUrl": "https://engineering.vanderbilt.edu/graduate-admissions/",
+          "ok": true,
+          "status": 200,
+          "statusCategory": "ok",
+          "finalUrl": "https://engineering.vanderbilt.edu/academics/graduate/",
           "error": null,
           "verification": null
         },
@@ -12873,9 +13041,7 @@
         "newCandidateDeadlines": [],
         "candidateSources": []
       },
-      "issueReasons": [
-        "international-link-broken"
-      ]
+      "issueReasons": []
     },
     {
       "id": "vanderbilt-phd-cs",
@@ -12905,17 +13071,17 @@
           "ok": true,
           "status": 200,
           "statusCategory": "ok",
-          "finalUrl": "https://engineering.vanderbilt.edu/departments/computer-science/graduate/admissions-requirements/",
+          "finalUrl": "https://computing.vanderbilt.edu/graduate-programs/",
           "error": null,
           "verification": null
         },
         "international": {
           "url": "https://engineering.vanderbilt.edu/graduate-admissions/",
           "source": "vanderbilt-phd-cs:international",
-          "ok": false,
-          "status": 404,
-          "statusCategory": "broken",
-          "finalUrl": "https://engineering.vanderbilt.edu/graduate-admissions/",
+          "ok": true,
+          "status": 200,
+          "statusCategory": "ok",
+          "finalUrl": "https://engineering.vanderbilt.edu/academics/graduate/",
           "error": null,
           "verification": null
         },
@@ -12946,9 +13112,7 @@
         "newCandidateDeadlines": [],
         "candidateSources": []
       },
-      "issueReasons": [
-        "international-link-broken"
-      ]
+      "issueReasons": []
     },
     {
       "id": "ucb-ba-data-science",
@@ -13292,9 +13456,8 @@
             "The deadline to submit an application for admission is DECEMBER 15, 23:59, Pacific Time",
             "Letters are due December 15",
             "Official transcripts are due December 15 along with the application (officially transcripts should be uploaded in your graduate application before you submit the application)",
-            "(3) GRE (optional) **GRE Requirement for Fall 2025-2026 Admissions Cycle Only** Students who wish to apply for admission to our graduate program for the 2025-2026 academic year (applications for this cycle are due December 15",
-            "Applicants must take the exam well before the December 15 deadline",
-            "Applicants must take the exam on or before the December 15 deadline"
+            "(3) GRE (optional) **GRE Requirement for Fall 2027-2028 Admissions Cycle Only** Students who wish to apply for admission to our graduate program for the 2027-2028 academic year (applications for this cycle are due December 15",
+            "Applicants must take the exam well before the December 15 deadline"
           ]
         }
       ],
@@ -13399,9 +13562,8 @@
             "The deadline to submit an application for admission is DECEMBER 15, 23:59, Pacific Time",
             "Letters are due December 15",
             "Official transcripts are due December 15 along with the application (officially transcripts should be uploaded in your graduate application before you submit the application)",
-            "(3) GRE (optional) **GRE Requirement for Fall 2025-2026 Admissions Cycle Only** Students who wish to apply for admission to our graduate program for the 2025-2026 academic year (applications for this cycle are due December 15",
-            "Applicants must take the exam well before the December 15 deadline",
-            "Applicants must take the exam on or before the December 15 deadline"
+            "(3) GRE (optional) **GRE Requirement for Fall 2027-2028 Admissions Cycle Only** Students who wish to apply for admission to our graduate program for the 2027-2028 academic year (applications for this cycle are due December 15",
+            "Applicants must take the exam well before the December 15 deadline"
           ]
         }
       ],
@@ -13842,7 +14004,7 @@
           "ok": true,
           "status": 200,
           "statusCategory": "ok",
-          "finalUrl": "https://www.stonybrook.edu/undergraduate-admissions/programs/cse.php",
+          "finalUrl": "https://www.stonybrook.edu/undergraduate-admissions/programs/computer-science.html",
           "error": null,
           "verification": null
         },
@@ -14675,7 +14837,7 @@
             "Spring Dates & Deadlines Domestic First-Year Students Application Date Recommended application submission date October 1 Students can continue to submit an application for consideration until capacity is",
             "Enrollment/Tuition Deposit deadline December 1 or 10 days after acceptance, whichever is later",
             "Housing Deposit deadline December 1 Classes begin January See UB Academic Calendar Fall Dates & Deadlines Domestic First-Year Students Application Date Application opens August 1 Recommended ACT test date for fall admission September/October Recommended SAT t…",
-            "eceipt of fall applications Mid-October Early Action November 1 Honors College Priority Consideration December 15 Free Application for Federal Student Aid (FAFSA) opens October Housing Application opens January 21 Regular Decision application completion deadl…",
+            "eceipt of fall applications Mid-October Free Application for Federal Student Aid (FAFSA) opens October Early Action November 1 Priority Scholarship Consideration December 1 Honors College Priority Consideration December 15 Housing Application opens January 21…",
             "UB FAFSA priority filing date March 1 However, you should file as early as possible to be considered for the best financial aid package",
             "Enrollment/Tuition Deposit deadline May 1 or 10 days after acceptance, whichever is later"
           ]
@@ -14763,7 +14925,7 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
-            "6/22/26 Application Materials 10/8/26 Frequently Asked Admissions Questions Application Deadlines MS Admission Applications accepted on a rolling basis",
+            "6/22/26 Application Materials 11/12/26 Frequently Asked Admissions Questions Application Deadlines MS Admission Applications accepted on a rolling basis",
             "Fall Priority Consideration : December 15 Spring Priority Consideration : October 15 International Applicants : May 1 PhD Admission Fall Admission : For early consideration for special scholarships, students are encouraged to apply by December 10th"
           ]
         }
@@ -14778,7 +14940,7 @@
         ],
         "detectedDeadlines": [
           {
-            "monthDay": "10-08",
+            "monthDay": "11-12",
             "occurrences": 1,
             "matchedCurrentRecord": false
           }
@@ -14789,15 +14951,15 @@
           "12-31"
         ],
         "newCandidateDeadlines": [
-          "10-08"
+          "11-12"
         ],
         "candidateSources": [
           {
-            "monthDay": "10-08",
-            "rawDate": "10/8/26",
+            "monthDay": "11-12",
+            "rawDate": "11/12/26",
             "source": "admission",
             "url": "https://engineering.buffalo.edu/computer-science-engineering/graduate/admissions.html",
-            "snippet": "6/22/26 Application Materials 10/8/26 Frequently Asked Admissions Questions Application Deadlines MS Admission Applications accepted on a rolling basis"
+            "snippet": "6/22/26 Application Materials 11/12/26 Frequently Asked Admissions Questions Application Deadlines MS Admission Applications accepted on a rolling basis"
           }
         ]
       },
@@ -14870,7 +15032,7 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
-            "6/22/26 Application Materials 10/8/26 Frequently Asked Admissions Questions Application Deadlines MS Admission Applications accepted on a rolling basis",
+            "6/22/26 Application Materials 11/12/26 Frequently Asked Admissions Questions Application Deadlines MS Admission Applications accepted on a rolling basis",
             "Fall Priority Consideration : December 15 Spring Priority Consideration : October 15 International Applicants : May 1 PhD Admission Fall Admission : For early consideration for special scholarships, students are encouraged to apply by December 10th"
           ]
         }
@@ -14885,7 +15047,7 @@
         ],
         "detectedDeadlines": [
           {
-            "monthDay": "10-08",
+            "monthDay": "11-12",
             "occurrences": 1,
             "matchedCurrentRecord": false
           }
@@ -14896,15 +15058,15 @@
           "12-31"
         ],
         "newCandidateDeadlines": [
-          "10-08"
+          "11-12"
         ],
         "candidateSources": [
           {
-            "monthDay": "10-08",
-            "rawDate": "10/8/26",
+            "monthDay": "11-12",
+            "rawDate": "11/12/26",
             "source": "admission",
             "url": "https://engineering.buffalo.edu/computer-science-engineering/graduate/admissions.html",
-            "snippet": "6/22/26 Application Materials 10/8/26 Frequently Asked Admissions Questions Application Deadlines MS Admission Applications accepted on a rolling basis"
+            "snippet": "6/22/26 Application Materials 11/12/26 Frequently Asked Admissions Questions Application Deadlines MS Admission Applications accepted on a rolling basis"
           }
         ]
       },
@@ -14978,7 +15140,7 @@
           "statusCategory": "ok",
           "snippets": [
             "and Data Innovation) MS Engineering Science (AI) MS Engineering Science (Data Science) MS Accepted Student Information Advising and Program Overview FAQs Graduate Practicum Track Summer Courses Data Sciences and Applications MPS Undergraduate Courses Micro-cr…",
-            "\" Maya 9/25/25 “The data science master’s program at UB has helped me to bridge the technical gaps between my undergraduate mathematics background and the skills required to start out in the data science industry",
+            "What Students Are Saying previous next Maya 9/25/25 “The data science master’s program at UB has helped me to bridge the technical gaps between my undergraduate mathematics background and the skills required to start out in the data science industry",
             "Spring enrollment: Apply by October 1 Fall enrollment: Apply by February 15 Please do not mail application materials"
           ]
         }
@@ -15245,7 +15407,7 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
-            "Student Clubs & Organizations Career Development Resources Academic Resources News Five New CDS Electives: Spring 2027 October 28, 2026 What each new course covers, who it's for, and what you need"
+            "Five New CDS Electives: Spring 2027 October 28, 2026 What each new course covers, who it's for, and what you need"
           ]
         },
         {
@@ -15254,7 +15416,7 @@
           "status": 200,
           "statusCategory": "ok",
           "snippets": [
-            "Student Clubs & Organizations Career Development Resources Academic Resources News Five New CDS Electives: Spring 2027 October 28, 2026 What each new course covers, who it's for, and what you need"
+            "Five New CDS Electives: Spring 2027 October 28, 2026 What each new course covers, who it's for, and what you need"
           ]
         }
       ],

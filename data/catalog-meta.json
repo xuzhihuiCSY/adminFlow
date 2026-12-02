@@ -1,11 +1,11 @@
 {
-  "lastVerified": "2026-11-01T16:34:57Z",
+  "lastVerified": "2026-12-02T07:29:16Z",
   "sourceSummary": "Official program, admissions, international student, and application pages are checked where available.",
   "summary": {
     "programsChecked": 158,
-    "brokenLinks": 13,
-    "protectedOrRateLimitedLinks": 15,
+    "brokenLinks": 12,
+    "protectedOrRateLimitedLinks": 23,
     "verifiedProtectedLinks": 5,
-    "programsNeedingDeadlineReview": 17
+    "programsNeedingDeadlineReview": 16
   }
 }
